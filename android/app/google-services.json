@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "58907666184",
+    "project_id": "mombabysmartcare-15f48",
+    "storage_bucket": "mombabysmartcare-15f48.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:58907666184:android:f29b1f381bc93dcd142ebd",
+        "android_client_info": {
+          "package_name": "com.example.mom_baby_smartcare"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "58907666184-ufnmj8pl05cird1c0fmhbf499e33rql0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIc2tAzRh4xQi2Lkbti3QSFd3HOBaJeAc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "58907666184-ufnmj8pl05cird1c0fmhbf499e33rql0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "58907666184-5k9gnnif8cnob2if94ggpd866arq6bee.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.momBabySmartcare"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
